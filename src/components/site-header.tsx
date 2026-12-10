@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { buttonVariants } from "@/components/ui/button";
 import { ventureName } from "@/lib/brand";
+import { donateUrl } from "@/lib/site";
 import { cn } from "cn";
 
 const links = [
@@ -33,6 +34,15 @@ export function SiteHeader() {
           >
             להרשמה ויצירת קשר
           </a>
+          <span className="mx-2 text-foreground/40">|</span>
+          <a
+            href={donateUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-sm font-semibold text-primary underline decoration-gold underline-offset-4"
+          >
+            לתרומה
+          </a>
         </nav>
         <nav className="hidden items-center gap-5 lg:flex" aria-label="ניווט ראשי">
           {links.map((link) => (
@@ -49,6 +59,17 @@ export function SiteHeader() {
             className={cn(buttonVariants({ size: "lg" }), "h-10 rounded-full px-4")}
           >
             לשותפות
+          </a>
+          <a
+            href={donateUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={cn(
+              buttonVariants({ size: "lg", variant: "outline" }),
+              "h-10 rounded-full border-2 border-gold px-4 font-semibold text-primary",
+            )}
+          >
+            לתרומה
           </a>
         </nav>
       </div>

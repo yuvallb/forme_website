@@ -10,6 +10,7 @@ import {
 } from "@/components/ui/card";
 import { buttonVariants } from "@/components/ui/button";
 import { eldadTestimony, ventureName, yonatanTestimony } from "@/lib/brand";
+import { donateUrl } from "@/lib/site";
 import { cn } from "cn";
 
 const glance = [
@@ -228,6 +229,17 @@ export default function Home() {
                 )}
               >
                 הרשמה למשתתפים
+              </a>
+              <a
+                href={donateUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={cn(
+                  buttonVariants({ size: "lg", variant: "outline" }),
+                  "h-12 w-full rounded-full border-2 border-gold px-4 text-base font-semibold text-primary sm:col-span-2",
+                )}
+              >
+                לתרומה בקמפיין הגיוס שלנו
               </a>
             </div>
           </div>
@@ -514,6 +526,26 @@ export default function Home() {
                 ))}
               </ul>
             </div>
+            <div className="surface-card flex flex-col items-center gap-4 px-6 py-7 text-center sm:px-8">
+              <h3 className="font-heading text-xl text-primary">
+                רוצים לתמוך באופן אישי?
+              </h3>
+              <p className="max-w-2xl text-base leading-7 text-foreground/80">
+                אנחנו מגייסים את תקציב הפיילוט בקמפיין גיוס המונים, כדי שהסדנה
+                תהיה ללא עלות למשתתפים. כל תרומה מקרבת אותנו לבמה.
+              </p>
+              <a
+                href={donateUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={cn(
+                  buttonVariants({ size: "lg" }),
+                  "h-12 rounded-full px-8 text-base",
+                )}
+              >
+                לעמוד הקמפיין
+              </a>
+            </div>
           </div>
         </section>
 
@@ -612,6 +644,14 @@ export default function Home() {
             </a>
             <a href="#inquire" className="text-foreground/75 transition-colors hover:text-primary">
               יצירת קשר
+            </a>
+            <a
+              href={donateUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-primary underline decoration-gold underline-offset-4"
+            >
+              לתרומה
             </a>
           </nav>
         </div>
