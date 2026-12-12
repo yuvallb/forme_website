@@ -214,7 +214,7 @@ export default function Home() {
                 "h-12 w-full max-w-sm rounded-full px-6 text-base sm:max-w-md",
               )}
             >
-              תמכו בו
+              תמכו בנו
             </a>
             <CampaignVideo />
           </div>
