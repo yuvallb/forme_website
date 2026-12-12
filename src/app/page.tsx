@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { ContactForm } from "@/components/contact-form";
 import { RegisterForm } from "@/components/register-form";
+import { CampaignVideo } from "@/components/campaign-video";
 import { SiteHeader } from "@/components/site-header";
 import {
   Card,
@@ -215,14 +216,7 @@ export default function Home() {
             >
               תמכו בו
             </a>
-            <video
-              className="mx-auto aspect-video w-full max-w-2xl rounded-2xl bg-muted object-contain shadow-sm ring-1 ring-border/60"
-              controls
-              playsInline
-              preload="metadata"
-            >
-              <source src="/videos/for_web_9_16.mp4" type="video/mp4" />
-            </video>
+            <CampaignVideo />
           </div>
           <div className="mt-5 w-full surface-card px-6 py-9 sm:px-8">
             <p className="text-xl leading-snug font-semibold text-foreground sm:text-2xl sm:leading-8">
