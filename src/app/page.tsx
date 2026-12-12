@@ -216,7 +216,7 @@ export default function Home() {
               תמכו בו
             </a>
             <video
-              className="mx-auto aspect-[9/16] w-full max-w-[min(100%,20rem)] rounded-2xl bg-muted shadow-sm ring-1 ring-border/60 sm:max-w-xs"
+              className="mx-auto aspect-video w-full max-w-2xl rounded-2xl bg-muted object-contain shadow-sm ring-1 ring-border/60"
               controls
               playsInline
               preload="metadata"
