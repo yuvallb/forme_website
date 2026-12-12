@@ -203,6 +203,27 @@ export default function Home() {
             <p>סדנת סטנדאפ בליווי רגשי למתמודדים אונקולוגיים בשלב השיקום</p>
             <p>ובסופה מופע בפני משפחה וחברים.</p>
           </div>
+          <div className="mt-5 flex w-full flex-col items-center gap-5 surface-card px-6 py-8 sm:px-8">
+            <a
+              href="https://my.israelgives.org/he/fundme/Thelaughterisforme"
+              target="_blank"
+              rel="noopener noreferrer"
+              className={cn(
+                buttonVariants({ size: "lg" }),
+                "h-12 w-full max-w-sm rounded-full px-6 text-base sm:max-w-md",
+              )}
+            >
+              תמכו בו
+            </a>
+            <video
+              className="mx-auto aspect-[9/16] w-full max-w-[min(100%,20rem)] rounded-2xl bg-muted shadow-sm ring-1 ring-border/60 sm:max-w-xs"
+              controls
+              playsInline
+              preload="metadata"
+            >
+              <source src="/videos/for_web_9_16.mp4" type="video/mp4" />
+            </video>
+          </div>
           <div className="mt-5 w-full surface-card px-6 py-9 sm:px-8">
             <p className="text-xl leading-snug font-semibold text-foreground sm:text-2xl sm:leading-8">
               יוצאים לדרך ב-<span dir="ltr">5/1/27</span>,
